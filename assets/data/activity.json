@@ -1,0 +1,27 @@
+[
+    {
+        "avatar": "assets/images/a-1.png",
+        "name": "David Smith",
+        "date": "13:20 | 03/28/2023",
+        "status": "Created",
+        "desc": "Create document & sent to ",
+        "people": "David Smith"
+    },
+    {
+        "avatar": "assets/images/a-2.png",
+        "name": "Marry Jones",
+        "date": "08:32 | 03/29/2023",
+        "link": true,
+        "status": "Shared",
+        "desc": "Share document to ",
+        "people": "David Kings, David Ersken"
+    },
+    {
+        "avatar": "assets/images/a-4.png",
+        "name": "Jonsona Jonson",
+        "date": "08:32 | 03/29/2023",
+        "status": "Signed",
+        "desc": "Signed document to ",
+        "people": "David Kings, David Ersken"
+    }
+]

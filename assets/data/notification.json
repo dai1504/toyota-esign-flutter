@@ -1,0 +1,44 @@
+[
+    {
+        "avatar": "assets/images/icons/9.png",
+        "title": "Maintaince Schedule",
+        "date": "2 hours ago",
+        "desc": "Small update on the application, we’ve fix the bug that causes...",
+        "read": false
+    },
+    {
+        "avatar": "assets/images/icons/10.png",
+        "title": "Esign: Approved request",
+        "date": "03/28/2023",
+        "desc": "Your request sent to Marry Jones has been approved...",
+        "read": true
+    },
+    {
+        "avatar": "assets/images/icons/9.png",
+        "title": "Maintaince Schedule",
+        "date": "2 hours ago",
+        "desc": "Small update on the application, we’ve fix the bug that causes...",
+        "read": false
+    },
+    {
+        "avatar": "assets/images/icons/10.png",
+        "title": "Esign: Approved request",
+        "date": "03/28/2023",
+        "desc": "Your request sent to Marry Jones has been approved...",
+        "read": true
+    },
+    {
+        "avatar": "assets/images/icons/9.png",
+        "title": "Maintaince Schedule",
+        "date": "2 hours ago",
+        "desc": "Small update on the application, we’ve fix the bug that causes...",
+        "read": false
+    },
+    {
+        "avatar": "assets/images/icons/10.png",
+        "title": "Esign: Approved request",
+        "date": "03/28/2023",
+        "desc": "Your request sent to Marry Jones has been approved...",
+        "read": true
+    }
+]

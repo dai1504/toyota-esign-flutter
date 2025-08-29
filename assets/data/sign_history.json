@@ -1,0 +1,20 @@
+[
+    {
+        "avatar": "assets/images/a-1.png",
+        "name": "David Smith",
+        "status": "Signed",
+        "job": "Financial Manager"
+    },
+    {
+        "avatar": "assets/images/a-2.png",
+        "name": "Marry Jones",
+        "status": "Waiting",
+        "job": "IT Support"
+    },
+    {
+        "avatar": "assets/images/a-6.png",
+        "name": "Loana Millroy",
+        "status": "Waiting",
+        "job": "Director of Sales"
+    }
+]
